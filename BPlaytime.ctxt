@@ -1,0 +1,14 @@
+#BlueJ class context
+comment0.target=BPlaytime
+comment0.text=\r\n\ Write\ a\ description\ of\ class\ BPlaytime\ here.\r\n\ \r\n\ @author\ (your\ name)\ \r\n\ @version\ (a\ version\ number\ or\ a\ date)\r\n
+comment1.params=
+comment1.target=BPlaytime()
+comment2.params=s
+comment2.target=boolean\ checkSong(BStrings)
+comment3.params=
+comment3.target=void\ prepare()
+comment4.params=
+comment4.target=void\ notes()
+comment5.params=
+comment5.target=void\ bass()
+numComments=6

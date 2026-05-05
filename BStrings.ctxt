@@ -1,0 +1,11 @@
+#BlueJ class context
+comment0.target=BStrings
+comment1.params=kb\ snd\ n\ h
+comment1.target=BStrings(java.lang.String,\ java.lang.String,\ java.lang.String,\ Counter)
+comment2.params=
+comment2.target=void\ act()
+comment3.params=
+comment3.target=java.lang.String\ getNote()
+comment4.params=
+comment4.target=void\ correctCheck()
+numComments=5

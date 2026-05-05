@@ -1,0 +1,11 @@
+#BlueJ class context
+comment0.target=Character
+comment1.params=c
+comment1.target=Character(Counter)
+comment2.params=
+comment2.target=void\ act()
+comment3.params=
+comment3.target=void\ getScore()
+comment4.params=
+comment4.target=void\ talk()
+numComments=5

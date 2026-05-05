@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=GPlaytime
+comment1.params=
+comment1.target=GPlaytime()
+comment2.params=k
+comment2.target=boolean\ checkSong(GtStrings)
+comment3.params=
+comment3.target=void\ prepare()
+comment4.params=
+comment4.target=void\ notes()
+comment5.params=
+comment5.target=void\ guitar()
+numComments=6
